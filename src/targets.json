@@ -1,0 +1,16 @@
+{
+  "exact_domains": [
+    "gov.dz", "sonatrach.dz", "mf.gov.dz", "poste.dz", "djezzy.dz", "ooredoo.dz", "mobilis.dz",
+    "baridi.dz", "eldjazair.com.dz", "naftal.dz", "cpa.dz", "cnac.dz", "airalgerie.dz",
+    "bnadel.dz", "bna.dz", "bdia.dz", "cncl.dz", "caar.dz", "arpt.dz", "mdn.dz",
+    "customs.dz", "douane.dz", "sonelgaz.dz", "aade.dz", "anp.dz", "mfd.gov.dz",
+    "mincom.dz", "mpt.gov.dz", "mesrs.dz", "ens.dz", "univ.dz"
+  ],
+  "brand_keywords": [
+    "sonatrach", "naftal", "mobilis", "djezzy", "ooredoo", "poste", "baridi",
+    "air algerie", "airalgerie", "etat algerien", "gouv dz", "ministere",
+    "banque nationale", "bna", "bdia", "cnac", "cpa", "arpt", "mdn",
+    "sonelgaz", "aade", "douane", "customs", "anp", "armee",
+    "education", "university", "univ", "recherche", "sante"
+  ]
+}

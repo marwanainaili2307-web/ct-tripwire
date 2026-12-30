@@ -1,0 +1,36 @@
+name: Monitor
+
+on:
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: 'Lookback hours'
+        required: false
+        default: '6'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CT_DB: data/ct_tripwire.db
+      CT_OUT: out/findings.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run CT Tripwire
+        run: python3 src/ct_tripwire.py --hours "${{ inputs.hours }}"
+      - name: Upload findings artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ct-findings-${{ github.run_id }}
+          path: out/
+          retention-days: 90
+          if-no-files-found: ignore
